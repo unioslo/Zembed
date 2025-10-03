@@ -1,0 +1,8 @@
+# requirements.txt
+flask
+requests
+chromadb
+sentence-transformers
+llama-cpp-python
+pypdf
+tqdm
